@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ворожки Самбора — народна мудрість і обряди</title>
+  <meta name="description" content="Традиції, послуги та історії ворожок із Самбора — передбачення, обряди, індивідуальна консультація.">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark */
+      --card:#0b1220;
+      --accent:#c9a15b;
+      --muted:#9aa6b2;
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#07101a);color:#eef2f7;margin:0;line-height:1.5}
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;background:linear-gradient(90deg,rgba(0,0,0,0.25),transparent);backdrop-filter: blur(4px)}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:radial-gradient(circle at 30% 30%,#f6e7c6,#b57a2b);display:grid;place-items:center;font-family:Playfair Display,serif;color:#111;font-size:20px;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin:0 10px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    main{max-width:1100px;margin:28px auto;padding:28px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .hero-card{background:var(--card);padding:28px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    h1{font-family:Playfair Display,serif;font-size:34px;margin:0 0 8px;color:#fff}
+    p.lead{color:var(--muted);margin:0 0 16px}
+
+    .services{display:flex;flex-direction:column;gap:14px}
+    .service{background:var(--glass);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .service h3{margin:0;font-size:18px;color:#fff}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+
+    .about{margin-top:22px;padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+    .thumb{aspect-ratio:4/3;border-radius:10px;background:linear-gradient(180deg,#26313a,#11161b);display:flex;align-items:flex-end;padding:10px;color:#fff;font-weight:600}
+
+    .sidebar{display:flex;flex-direction:column;gap:14px}
+    .contact{padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#a8752e);color:#0b0b0b;font-weight:700;text-decoration:none}
+
+    footer{max-width:1100px;margin:26px auto;padding:22px;text-align:center;color:var(--muted)}
+
+    /* responsiveness */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      nav{display:none}
+      .grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:1fr}
+      header{padding:14px}
+    }
+
+    /* subtle ornaments */
+    .rune{font-family:Playfair Display,serif;color:var(--accent);font-size:30px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">ВС</div>
+      <div>
+        <div style="font-weight:700">Ворожки Самбора</div>
+        <div style="font-size:12px;color:var(--muted)">традиції. обряди. консультації</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">Про нас</a>
+      <a href="#services">Послуги</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Ворожки Самбора — берегині старовинних знань</h1>
+        <p class="lead">Тут поєднуються народна мудрість, обряди та індивідуальні консультації. Ми пропонуємо сучасний підхід до традиційних практик — щиро, безпечнo і з повагою до коріння.</p>
+        <div class="services" id="services">
+          <div class="service">
+            <h3>Передбачення (особисті консультації)</h3>
+            <p style="color:var(--muted);margin:6px 0 0">Карти, ворожіння на нитках, читання долі — індивідуально.</p>
+          </div>
+          <div class="service">
+            <h3>Обряди та ритуали</h3>
+            <p style="color:var(--muted);margin:6px 0 0">Захисні обереги, обряди очищення, традиційні народні практики.</p>
+          </div>
+          <div class="service">
+            <h3>Історії та навчання</h3>
+            <p style="color:var(--muted);margin:6px 0 0">Майстер-класи, лекції про традиції Самбора та Західної України.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+          <a class="btn" href="#contacts">Записатись</a>
+          <span style="color:var(--muted);font-size:13px">Або зателефонуйте: <strong style="color:#fff">+380 (XX) XXX-XXXX</strong></span>
+        </div>
+
+        <div class="about" id="about">
+          <h3 style="margin-top:0">Про походження</h3>
+          <p style="color:var(--muted);margin:6px 0 0">Самбірщина багата на народні традиції. Наші ворожки — це носії легенд, обрядів та простих порад, що передавалися в родинах поколіннями. Ми працюємо етично і поважаємо вибір кожного.</p>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="contact">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
+            <div class="rune">✵</div>
+            <div>
+              <div style="font-weight:700">Контактна інформація</div>
+              <div style="color:var(--muted);font-size:13px">Самбір, Львівська область</div>
+            </div>
+          </div>
+          <form action="mailto:info@example.com" method="post" enctype="text/plain">
+            <label style="font-size:13px;color:var(--muted)">Ім'я</label>
+            <input type="text" name="name" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;background:#07101a;border:1px solid rgba(255,255,255,0.03);color:#eef2f7">
+            <label style="font-size:13px;color:var(--muted)">Повідомлення</label>
+            <textarea name="message" rows="4" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;background:#07101a;border:1px solid rgba(255,255,255,0.03);color:#eef2f7"></textarea>
+            <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+              <button class="btn" type="submit">Надіслати</button>
+              <a class="btn" href="#" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:8px 12px;border-radius:8px">Детальніше</a>
+            </div>
+          </form>
+        </div>
+
+        <div style="padding:16px;border-radius:12px;background:var(--card)">
+          <div style="font-weight:700;margin-bottom:8px">Години роботи</div>
+          <div style="color:var(--muted);font-size:14px">Пн–Пт: 10:00–18:00<br>Сб: 10:00–14:00<br>Нд: за записом</div>
+        </div>
+
+        <div style="padding:16px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);">
+          <div style="font-weight:700;margin-bottom:8px">Відгуки</div>
+          <div style="color:var(--muted);font-size:13px">"Дякую — легка й корисна консультація, все точно та делікатно." — Марія</div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2 style="font-family:Playfair Display,serif">Галерея</h2>
+      <p style="color:var(--muted)">Невеликі миті з наших обрядів та майстер-класів.</p>
+      <div class="gallery" id="gallery">
+        <div class="thumb">Майстер-клас: в'язання оберега</div>
+        <div class="thumb">Збір трав для оберегів</div>
+        <div class="thumb">Традиційний обряд очищення</div>
+        <div class="thumb">Карти та символи</div>
+        <div class="thumb">Підготовка до свята</div>
+        <div class="thumb">Мандрівки по місцевості</div>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2 style="font-family:Playfair Display,serif">Часті запитання</h2>
+      <div style="margin-top:10px;background:var(--card);padding:14px;border-radius:12px">
+        <details style="color:var(--muted);margin-bottom:8px"><summary style="cursor:pointer;color:#fff;font-weight:600">Чи безпечно звертатися?</summary><div style="margin-top:8px">Ми працюємо етично, не практикуємо небезпечні чи незаконні ритуали. Під час консультації ви обговорюєте свої межі та очікування.</div></details>
+        <details style="color:var(--muted)"><summary style="cursor:pointer;color:#fff;font-weight:600">Чи потрібен запис?</summary><div style="margin-top:8px">Рекомендуємо записатися заздалегідь — особливо на індивідуальні сесії та майстер-класи.</div></details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contacts">
+    <div style="font-weight:700">Ворожки Самбора</div>
+    <div style="color:var(--muted);margin-top:6px">© 2025 — Усі права захищені. Зв'язок: info@example.com</div>
+  </footer>
+
+</body>
+</html>
